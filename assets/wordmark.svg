@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" role="img" aria-labelledby="title">
+  <title id="title">Пиши, сокращай</title>
+  <rect width="900" height="154" rx="12" fill="#faf4e8"/>
+  <path d="M0 45H900 M0 102H900" stroke="#dfd9cb"/>
+  <path d="M62 0V154 M67 0V154" stroke="#eeb2a3"/>
+  <g fill="#212b35" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="80" letter-spacing="-3">
+    <text x="112" y="102">Пиши, сокращай</text>
+  </g>
+  <path d="M357 130Q509 115 703 126Q558 122 422 137" stroke="#b73121" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g transform="translate(735 120) rotate(-39)" stroke="#33291f" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M0 0 33-12H132Q139-12 139-5V5Q139 12 132 12H33Z" fill="#f5ce99"/>
+    <path d="M0 0 12-4V4Z" fill="#b73121" stroke="#b73121"/>
+    <path d="M33-12H126V12H33L37 4 33 0 37-4Z" fill="#d93e28"/>
+    <path d="M37-4H126" stroke="#ffa17a"/>
+    <path d="M37 5H126" stroke="#912514"/>
+    <path d="M125-12V12" stroke-width="4"/>
+  </g>
+</svg>
