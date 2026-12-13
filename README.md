@@ -67,19 +67,15 @@ npx skills add Dankosik/pishi-sokrashchai -g -a codex claude-code
 <details>
 <summary><strong>Проверить или обновить навык</strong></summary>
 
-В списке найдите `pishi-sokrashchai` и проверьте, указан ли рядом ваш агент.
+**Проверка.** Выполните `npx skills list -g` для личных навыков или `npx skills list` в папке проекта. Найдите `pishi-sokrashchai` и проверьте, указан ли рядом ваш агент.
 
-**Для всех проектов** используйте `npx skills list -g`. Обновить «Пиши, сокращай» можно одной командой.
-
-```sh
-npx skills update pishi-sokrashchai -g
-```
-
-**В папке проекта** используйте `npx skills list`. Для обновления укажите `-p`.
+**Обновление.** Сохраните свои правки, если меняли файлы навыка. Затем повторите команду установки с тем же выбором клиента и проекта. Например, чтобы обновить личную копию для Claude Code, выполните
 
 ```sh
-npx skills update pishi-sokrashchai -p
+npx skills add Dankosik/pishi-sokrashchai -g -a claude-code
 ```
+
+Выбор клиента важен. При проверке в `skills 1.10.1` общая команда обновления из Codex оставила прежнюю копию в папке Claude Code.
 
 </details>
 
